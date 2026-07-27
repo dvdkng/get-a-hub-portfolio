@@ -52,10 +52,10 @@ taperecorder.addEventListener("click", () => {
   const isActive = taperecorder.classList.contains("active");
   const img = taperecorder.querySelector("img");
   if (isActive) {
-    img.setAttribute("src", "/assets/Taperecorder-active.png");
+    img.setAttribute("src", "assets/Taperecorder-active.png");
     music.play();
   } else {
-    img.setAttribute("src", "/assets/Taperecorder.png");
+    img.setAttribute("src", "assets/Taperecorder.png");
     music.pause();
     music.currentTime = 0;
   }
@@ -81,7 +81,7 @@ Object.keys(overlayList).forEach(key => {
 
   if (element) {
     element.addEventListener("click", () => {
-      overlayImage.src = `/assets/${overlayList[key]}`;
+      overlayImage.src = `assets/${overlayList[key]}`;
       overlay.classList.add("active");
     });
   }
